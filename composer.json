@@ -1,0 +1,70 @@
+{
+    "name": "dept-of-scrapyard-robotics/freenove-case",
+    "description": "Drive a Freenove FNK0107 computer case for the Raspberry Pi 5 with the ScrapyardIO GPIO framework: its fans, lights, temperature and fan speeds on the expansion board, and its SSD1306 OLED, as one object.",
+    "type": "library",
+    "version": "0.12.0",
+    "keywords": [
+        "freenove",
+        "fnk0107",
+        "raspberry-pi",
+        "fan",
+        "led",
+        "i2c",
+        "scrapyard-io"
+    ],
+    "license": "MIT",
+    "homepage": "https://dosr.projectsaturnstudios.com",
+    "authors": [
+        {
+            "name": "Angel Gonzalez",
+            "email": "angel@projectsaturnstudios.com"
+        }
+    ],
+    "require": {
+        "php": "~8.4.27||^8.5.12",
+        "dept-of-scrapyard-robotics/ssd1306": "^0.12.0",
+        "gpio/contracts": "^0.12.0",
+        "gpio/integrated-circuits": "^0.12.0",
+        "gpio/nuts-and-bolts": "^0.12.0",
+        "venusian-voyager/nuts-and-bolts": "^0.12.0",
+        "venusian-voyager/vessel": "^0.12.0"
+    },
+    "require-dev": {
+        "gpio/i2c": "^0.12.0",
+        "pestphp/pest": "^5",
+        "venusian-voyager/config": "^0.12.0",
+        "venusian-voyager/contracts": "^0.12.0"
+    },
+    "suggest": {
+        "gpio/i2c": "^0.12.0 - the I2C connection the board and the OLED are on",
+        "microscrap/scrapyard-linux": "^0.12.0 - the native driver: i2c-dev on Linux"
+    },
+    "autoload": {
+        "psr-4": {
+            "DeptOfScrapyardRobotics\\Actuators\\FreenoveCase\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DeptOfScrapyardRobotics\\Actuators\\FreenoveCase\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.12.x-dev"
+        },
+        "venusian": {
+            "providers": [
+                "DeptOfScrapyardRobotics\\Actuators\\FreenoveCase\\Providers\\FreenoveCaseServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
